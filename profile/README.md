@@ -12,6 +12,8 @@ PyPI | About | Repo | Cite
 [`asleep`](https://pypi.org/project/asleep/) | A sleep classifier for wearable sensor data using machine learning | [OxWearables/asleep](https://github.com/OxWearables/asleep) | [Citation](https://www.nature.com/articles/s41746-024-01065-0)
 [`actinet`](https://pypi.org/project/actinet/) | An activity classification model based on self-supervised learning for wrist-worn accelerometer data. | [OxWearables/actinet](https://github.com/OxWearables/actinet) | [Citation](https://github.com/OxWearables/actinet/blob/master/CITATION.md)
 
+Please note that a license is required for non-academic users. For further details, kindly contact: https://innovation.ox.ac.uk/about/people/karl-dickinson/
+
 ## Latest Research
 
 - Fulda ES, Portas L, Harper C, Preiss D, Bennett D, Doherty A. Association of Daily Steps with Incident Non-Alcoholic Fatty Liver Disease: Evidence from the UK Biobank Cohort. Med Sci Sports Exerc. 2025 Apr 24:10.1249/MSS.0000000000003738. doi: 10.1249/MSS.0000000000003738. Epub ahead of print. PMID: 40279651; PMCID: PMC7617666.

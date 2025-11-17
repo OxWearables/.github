@@ -11,6 +11,7 @@ PyPI | About | Repo | Cite
 [`stepcount`](https://pypi.org/project/stepcount/) | Improved Step Counting via Foundation Models for Wrist-Worn Accelerometers | [OxWearables/stepcount](https://github.com/OxWearables/stepcount) | [Citation](https://github.com/OxWearables/stepcount/blob/main/CITATION.cff)
 [`asleep`](https://pypi.org/project/asleep/) | A sleep classifier for wearable sensor data using machine learning | [OxWearables/asleep](https://github.com/OxWearables/asleep) | [Citation](https://www.nature.com/articles/s41746-024-01065-0)
 [`actinet`](https://pypi.org/project/actinet/) | An activity classification model based on self-supervised learning for wrist-worn accelerometer data. | [OxWearables/actinet](https://github.com/OxWearables/actinet) | [Citation](https://github.com/OxWearables/actinet/blob/master/CITATION.md)
+--| Self-supervised learning model for wearables using the UK-Biobank (>700,000 person-days) | [OxWearables/ssl-wearables](https://github.com/OxWearables/ssl-wearables) | [Citation](https://www.nature.com/articles/s41746-024-01062-3)
 
 Please note that a license is required for non-academic users. For further details, kindly contact: https://innovation.ox.ac.uk/about/people/karl-dickinson/
 

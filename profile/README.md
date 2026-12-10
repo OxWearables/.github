@@ -14,7 +14,7 @@ PyPI | About | Repo | Cite
 --| Self-supervised learning model for wearables using the UK-Biobank (>700,000 person-days) | [OxWearables/ssl-wearables](https://github.com/OxWearables/ssl-wearables) | [Citation](https://www.nature.com/articles/s41746-024-01062-3)
 -- | Sensori is a self-supervised foundation model that learns health representations from 24 hours of wrist accelerometer data | [OxWearables/Sensori](https://github.com/OxWearables/Sensori) | [Citation](https://arxiv.org/abs/2608.29494)
 
-Non-academic users need a license. For licensing enquiries, contact [Dr Joan Gannon](mailto:joan.gannon@innovation.ox.ac.uk) at Oxford University Innovation.
+Non-academic users need a license. For licensing enquiries, email [Dr Joan Gannon](https://massspec.chem.ox.ac.uk/people/dr-joan-gannon) (Oxford University Innovation) at <joan.gannon@innovation.ox.ac.uk>.
 
 ## Latest Research
 
